@@ -3,3 +3,14 @@ p
     color: green;
     text-align: center;
 }
+
+.mydiv
+{ 
+    background-color: lightgray;
+    color: blue;
+}
+
+#myh1
+{
+    color: orange;
+}
